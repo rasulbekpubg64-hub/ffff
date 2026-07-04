@@ -1,0 +1,24 @@
+{
+  "name": "github",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rasulbekpubg64-hub/rasulbek-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/rasulbekpubg64-hub/rasulbek-/issues"
+  },
+  "homepage": "https://github.com/rasulbekpubg64-hub/rasulbek-#readme",
+  "dependencies": {
+    "node-telegram-bot-api": "^1.1.2"
+  }
+}
